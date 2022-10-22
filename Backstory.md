@@ -32,3 +32,12 @@ TODO
 
 TODO
 
+**5 = Nova Forma (New Form)
+
+At the end of the 4th age, we evolve into a new form and live on the next planet in the solar system.
+
+This happens because the sun goes nova, and this causes our DNA to mutate rapidly into the new form.
+
+This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolution to the next form) represent the planet we are on.
+
+Other planets have different ages / forms.
