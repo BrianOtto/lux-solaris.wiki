@@ -1,7 +1,15 @@
-[Lux Solaris](Lux-Solaris)
+### [Getting Started](Start)
 
-A guide to the world of Lux Solaris.
+* What is Lux Solaris?
+* Requirements
+* How to Play
+* Community
+* Help
 
-[Development](Development)
+### [Lux Solaris](Lux-Solaris)
+
+A design guide to the world of Lux Solaris.
+
+### [Development](Development)
 
 A place for developer guidelines and resources.
