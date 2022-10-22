@@ -8,7 +8,7 @@ It is a story about the birth of humanity and the cycles it must go through to e
 * We started off as souls made from light, with no corporeal form
 * This light is a form of electromagnetic energy that has consciousness
 * We are also known as sols / hue-mans / sol-omons
-* The cycles we go through are known as Planetary Ages
+* The cycles we go through are known as the Planetary Ages
 
 ### Planetary Ages
 
@@ -16,7 +16,7 @@ On Earth, humanity goes through 4 ages of de/evolution. Each age ends in a catac
 
 Cataclysms are used to cull the species and only allow the most evolved to survive. However, it is the evolution of the soul that matters. The body actually devolves after each cataclysm, which forces the soul to struggle harder and learn more about itself. If you don't struggle, then you die and return to source (i.e. the sun).
 
-At the end of each age, the sun's electromagnetic energy gets more intense. This eventually causes the known world to be destroyed and reset itself to a new paradise-like beginning. It also causes the DNA of the survivors to mutate in different ways.
+At the end of each age, the sun's electromagnetic energy gets more intense. Over time, this causes the known world to be destroyed, and it resets itself to a new paradise-like state. It also causes the DNA of the survivors to mutate in different ways.
 
 **1 = Aevum Lux (Age of Light)**
 
@@ -35,7 +35,7 @@ This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an a
 
 * Similar to the stories of Lemuria or Greek gods
 * We are "giants" with incredible strength and long lifespans
-* We also have magical powers provided by the "demons"
+* We also have magic powers provided by the "demons"
 * This dark magic eventually takes over our culture
 * The cataclysm causes our DNA to mutate into "nephilim" and humans
 
@@ -52,10 +52,10 @@ This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an a
 **4 = Aevum Obscurum (Age of Darkness)**
 
 * Similar to our current time period
-* In the beginning, we use pagan rituals / demon magic for power over others
-* Then we learn how to use technology (secretly inspired by aliens / demons)
-* Eventually we combine the two into machine / demon hybrids (i.e. AI)
-* Our culture is taken over by the demons
+* In the beginning, we use pagan rituals / "demon" magic for power over others
+* Then we learn how to use technology, which was covertly inspired by aliens / "demons"
+* Eventually we combine the two into machine / "demon" hybrids (i.e. AI)
+* Our culture is taken over by the "demons"
 
 **5 = Nova Forma (New Form)**
 
