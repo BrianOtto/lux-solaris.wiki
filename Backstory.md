@@ -69,9 +69,9 @@ Other planets have different ages / forms.
 
 **Notes**
 
-I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names should be exchanged with something new and made-up. We want to create our own Fantasy world.
-
-The game takes place in the Age of Heroes, but we will sometimes have contact with the other ages through magic or time travel technology.
+* I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names should be exchanged with something new and made-up. We want to create our own Fantasy world.
+* The game takes place in the Age of Heroes.
+* We will sometimes have contact with the other ages through magic or time travel technology.
 
 ### Solar Ages
 
