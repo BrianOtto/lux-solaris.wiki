@@ -27,7 +27,7 @@ At the end of each age, the sun's electromagnetic energy gets more intense. This
 * Some children rebel because this will cause them to lose their powers
 * They escape to another dimension and become "demons" (i.e. souls with no bodies)
 * They are also known as the Fae / Jinn / Fallen Angels
-* The "cataclysm" was being forced into material bodies
+* The "cataclysm" was about being forced into material bodies
 
 **2 = Aevum Magia (Age of Magic)**
 
