@@ -61,7 +61,7 @@ This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an a
 
 At the end of the 4th age, we evolve into a new form and live on the next planet in the solar system.
 
-This happens because the sun goes nova causes our DNA to rapidly mutate into a new form.
+This happens because the sun goes nova and causes our DNA to rapidly mutate into a new form.
 
 This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolution) represent the planet we are on.
 
@@ -69,9 +69,9 @@ Other planets have different ages / forms.
 
 **Notes**
 
-I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names / powers should be exchanged with something new and made-up. We want to create our own Fantasy world.
+I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names should be exchanged with something new and made-up. We want to create our own Fantasy world.
 
-The game takes place in the Age of Heroes.
+The game takes place in the Age of Heroes, but we will sometimes have contact with the other ages through magic or time travel technology.
 
 ### Solar Ages
 
