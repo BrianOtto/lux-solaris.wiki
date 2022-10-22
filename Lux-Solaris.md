@@ -1,5 +1,14 @@
+Getting Started
+---------------
+
+* What is Lux Solaris?
+* Requirements
+* How to Play
+* Community
+* Help
+
 Description
-===========
+-----------
 
 **[Overview](Overview)**
 * Summary
@@ -21,7 +30,7 @@ Description
 **[The End Game](Ending)**
 
 Controls
-========
+--------
 
 **[User Interface](UI)**
 * HUD
@@ -36,7 +45,7 @@ Controls
 * Mouse
 
 Mechanics
-=========
+---------
 
 **[Combat](Combat)**
 * Melee
@@ -51,7 +60,7 @@ Mechanics
 **[Death](Death)**
 
 Art
-===
+---
 
 **[Overall Concept](Art-Concept)**
 
