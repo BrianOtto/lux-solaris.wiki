@@ -1,5 +1,5 @@
-Game Description
-================
+Description
+===========
 
 **[Overview](Overview)**
 * Summary
@@ -20,8 +20,8 @@ Game Description
 
 **[The End Game](Ending)**
 
-Game Controls
-=============
+Controls
+========
 
 **[User Interface](UI)**
 * HUD
@@ -35,8 +35,8 @@ Game Controls
 * Keyboard
 * Mouse
 
-Game Mechanics
-==============
+Mechanics
+=========
 
 **[Combat](Combat)**
 * Melee
@@ -50,8 +50,8 @@ Game Mechanics
 
 **[Death](Death)**
 
-Game Art
-========
+Art
+===
 
 **[Overall Concept](Art-Concept)**
 
