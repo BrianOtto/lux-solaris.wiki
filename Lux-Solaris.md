@@ -10,7 +10,7 @@ Description
 
 **[Key Features](Features)**
 
-**Story / Backstory**
+**[Story / Backstory](Story)**
 * [Backstory]()
 * Story Arcs
 * Characters
