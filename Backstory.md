@@ -31,7 +31,7 @@ At the end of each age, the sun's electromagnetic energy gets more intense. This
 
 **2 = Aevum Magia (Age of Magic)**
 
-This is sometimes called Aevum Deis (Age of Gods), but some see this as an affront to the one true god, our sun.
+This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an affront to the one true god, our sun.
 
 * Similar to the stories of Lemuria or Greek gods
 * We are "giants" with incredible strength and long lifespans
