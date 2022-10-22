@@ -16,21 +16,46 @@ On Earth, humanity goes through 4 ages of de/evolution. Each age ends in a catac
 
 Cataclysms are used to cull the species and only allow the most evolved to survive. However, it is the evolution of the soul that matters. The body actually devolves after each cataclysm, which forces the soul to struggle harder and learn more about itself. If you don't struggle, then you die and return to source (i.e. the sun).
 
+At the end of each age, the sun's electromagnetic energy gets more intense. This eventually causes the known world to be destroyed and reset itself to a new paradise-like beginning. It also causes the DNA of the survivors to mutate in different ways.
+
 **1 = Aevum Lux (Age of Light)**
 
-TODO
+* Similar to the stories of Eden
+* We are "angels" with no material form
+* However, we are also children and need to learn how the world works
+* The Sun and Earth create bodies for us to learn in (i.e. the giants)
+* Some children rebel because this will cause them to lose their powers
+* They escape to another dimension and become "demons" (i.e. souls with no bodies)
+* They are also known as the Fae / Jinn / Fallen Angels
+* The "cataclysm" was being forced into material bodies
 
 **2 = Aevum Magia (Age of Magic)**
 
 This is sometimes called Aevum Deis (Age of Gods), but some see this as an affront to the one true god, our sun.
 
+* Similar to the stories of Lemuria or Greek gods
+* We are "giants" with incredible strength and long lifespans
+* We also have magical powers provided by the "demons"
+* This dark magic eventually takes over our culture
+* The cataclysm causes our DNA to mutate into "nephilim" and humans
+
 **3 = Aevum Heroes (Age of Heroes)**
 
-TODO
+* Similar to the stories of Atlantis or Greek demigods
+* Some "giants" devolved into "nephilim" and had powers like Perseus or Heracles
+* Some "giants" devolved into animal hybrids like the Minotaur
+* Some "giants" devolved into regular humans
+* Jealousy (of other's powers) takes over our culture
+* Technology is created to fill this need, but it gets out of control
+* The cataclysm causes our DNA to mutate into humans only
 
 **4 = Aevum Obscurum (Age of Darkness)**
 
-TODO
+* Similar to our current time period
+* In the beginning, we use pagan rituals / demon magic for power over others
+* Then we learn how to use technology (secretly inspired by aliens / demons)
+* Eventually we combine the two into machine / demon hybrids (i.e. AI)
+* Our culture is taken over by the demons
 
 **5 = Nova Forma (New Form)**
 
@@ -38,6 +63,18 @@ At the end of the 4th age, we evolve into a new form and live on the next planet
 
 This happens because the sun goes nova, and this causes our DNA to mutate rapidly into the new form.
 
-This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolution to new form) represent the planet we are on.
+This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolution) represent the planet we are on.
 
 Other planets have different ages / forms.
+
+**Notes**
+
+I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names / powers should be exchanged with something new and made-up. We want to create our own Fantasy world.
+
+The game takes place in the Age of Heroes.
+
+### Solar Ages
+
+TODO: Describe the way humanity evolves through different planets
+
+Mars > Earth > Venus > Mercury > Source / Sun
