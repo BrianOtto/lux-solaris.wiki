@@ -61,7 +61,7 @@ This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an a
 
 At the end of the 4th age, we evolve into a new form and live on the next planet in the solar system.
 
-This happens because the sun goes nova, and this causes our DNA to mutate rapidly into the new form.
+This happens because the sun goes nova causes our DNA to rapidly mutate into a new form.
 
 This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolution) represent the planet we are on.
 
