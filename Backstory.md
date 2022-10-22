@@ -34,7 +34,7 @@ At the end of each age, the sun's electromagnetic energy gets more intense. Over
 This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an affront to the one true god, our sun.
 
 * Similar to the stories of Lemuria or Greek gods
-* We are "giants" with incredible strength and long lifespans
+* We are giants with incredible strength and long lifespans
 * We also have magic powers provided by the "demons"
 * This dark magic eventually takes over our culture
 * The cataclysm causes our DNA to mutate into "nephilim" and humans
@@ -42,9 +42,9 @@ This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an a
 **3 = Aevum Heroes (Age of Heroes)**
 
 * Similar to the stories of Atlantis or Greek demigods
-* Some "giants" devolved into "nephilim" and had powers like Perseus or Heracles
-* Some "giants" devolved into animal hybrids like the Minotaur
-* Some "giants" devolved into regular humans
+* Some giants devolved into "nephilim" and had powers like Perseus or Heracles
+* Some giants devolved into animal hybrids like the Minotaur
+* Some giants devolved into regular humans
 * Jealousy (of other's powers) takes over our culture
 * Technology is created to fill this need, but it gets out of control
 * The cataclysm causes our DNA to mutate into humans only
