@@ -1,4 +1,4 @@
-### [Getting Started](Start)
+### [Getting Started](Play)
 
 * What is Lux Solaris?
 * Requirements
