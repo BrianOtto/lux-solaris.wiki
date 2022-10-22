@@ -1,12 +1,3 @@
-Getting Started
----------------
-
-* What is Lux Solaris?
-* Requirements
-* How to Play
-* Community
-* Help
-
 Description
 -----------
 
