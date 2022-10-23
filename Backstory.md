@@ -71,6 +71,8 @@ They are the "servants of Solomon's temple" or more precisely the "servants of t
 
 The Holy of Holies was a room inside Solomon's temple that was used to bring "demons" across the veil and into this world. The Ark was a nuclear device, that was placed inside this room, that would open a portal to their dimension and allow them to cross over. From there, they would be captured and placed into bodies.
 
+A pentagram represents a human body and a circle around it binds any being inside the body. Symbols are one way they would capture "demons".
+
 **5 = Nova Forma (New Form)**
 
 At the end of the 4th age, we evolve into a new form and live on the next planet in the solar system.
