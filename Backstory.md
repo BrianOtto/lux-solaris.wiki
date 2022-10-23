@@ -18,7 +18,7 @@ Cataclysms are used to cull the species and only allow the most evolved to survi
 
 At the end of each age, the sun's electromagnetic energy gets more intense. Over time, this causes the known world to be destroyed, and it resets itself to a new paradise-like state. It also causes the DNA of the survivors to mutate in different ways.
 
-This cycle can be represented by a clock where each age is 15 minutes long, or as an early form of the Celtic cross.
+These cycles can be represented by a clock where each age is 15 minutes long, or as an early form of the Celtic cross.
 
 **1 = Aevum Lux (Age of Light)**
 
