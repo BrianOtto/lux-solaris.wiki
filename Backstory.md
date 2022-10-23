@@ -57,6 +57,16 @@ This is sometimes called **Aevum Deis (Age of Gods)**, but some see this as an a
 * Eventually we combine the two into machine / "demon" hybrids (i.e. AI)
 * Our culture is taken over by the "demons"
 
+During this age, we have the rise of the Knights Templar, who were originally headquartered in Solomon's Temple.
+
+This tells us exactly who they are and what they have been tasked to do ...
+* Knights = servant
+* Templar = belonging to a temple
+* Solomon = sol/sun omon/man
+* Temple = body
+
+They are the "servants of Solomon's temple" or more precisely the "servants of the sun and humanity's body". Their goal is to capture all remaining "demons" and place them into material bodies, so they have a chance to evolve before the end of the last age. This is why we are being taken over by "demons". It is not an evil agenda, even though it appears this way. It is "god's last chance to save these souls".
+
 **5 = Nova Forma (New Form)**
 
 At the end of the 4th age, we evolve into a new form and live on the next planet in the solar system.
@@ -65,7 +75,7 @@ This happens because the sun goes nova and causes our DNA to rapidly mutate into
 
 This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolution) represent the planet we are on.
 
-Other planets have different ages / forms.
+Other planets have different ages / forms. This is why some ETs have 6 fingers.
 
 **Notes**
 
