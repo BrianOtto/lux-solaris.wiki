@@ -65,7 +65,7 @@ This tells us exactly who they are and what they have been tasked to do ...
 * Solomon = sol/sun omon/man
 * Temple = body
 
-They are the "servants of Solomon's temple" or more precisely the "servants of the sun and humanity's body". Their goal is to capture all remaining "demons" and place them into material bodies, so they have a chance to evolve before the end of the last age. This is why we are being taken over by "demons". It is not an evil agenda, even though it appears this way. It is "god's last chance to save these souls".
+They are the "servants of Solomon's temple" or more precisely the "servants of the sun and humanity's body". Their goal is to capture all remaining "demons" and place them into material bodies, so they have a chance to evolve before the end of the last age. This is why we are being taken over by "demons". It is not an evil agenda. It is "god's last chance to save these souls".
 
 The Holy of Holies was a room inside Solomon's temple that was used to bring "demons" across the veil and into this world. The Ark was a nuclear device, that was placed inside this room, that would open a portal to their dimension and allow them to cross over. From there, they would be captured and placed into bodies.
 
