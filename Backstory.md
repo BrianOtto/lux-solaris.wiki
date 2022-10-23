@@ -90,8 +90,10 @@ Other planets have different ages / forms. This is why some ETs have 6 fingers.
 * The game takes place in the Age of Heroes.
 * We will sometimes have contact with the other ages through magic or time travel technology.
 
-### Solar Ages
+### Solar System
 
-TODO: Describe the way humanity evolves through different planets
+The solar system contains a series of planets that are used to evolve humanity into a solar being.
 
-Mars > Earth > Venus > Mercury > Source / Sun
+We are currently experiencing the Planetary Ages of Earth, but previously we were on Mars.
+
+After Earth, we will evolve on Venus, then Mercury, and eventually return to our source, the Sun.
