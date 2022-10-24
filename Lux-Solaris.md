@@ -12,7 +12,7 @@ Description
 
 **[Story / Backstory](Story)**
 * [Backstory](Backstory)
-* Story Arcs
+* [Story & Arcs](Story)
 * Characters
 * Areas
 
