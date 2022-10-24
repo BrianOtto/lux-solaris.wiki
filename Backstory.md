@@ -27,9 +27,9 @@ These cycles can be represented by a clock where each age is 15 minutes long, or
 * However, we are also children and need to learn how the world works
 * The Sun and Earth create bodies for us to learn in (i.e. the giants)
 * Some children rebel because this will cause them to lose their powers
-* They escape to another dimension and become "demons" (i.e. souls with no bodies)
-* They are also known as the Fae / Jinn / Fallen Angels
-* The "cataclysm" was about being forced into material bodies
+* They escape to another dimension and become "demons" (i.e. immature souls with no bodies)
+* They are also known as the Fae / Jinn / Shadow People / Fallen Angels
+* The "cataclysm" was about being forced into material bodies (i.e. the Fall of Eden)
 
 **2 = Aevum Magia (Age of Magic)**
 
