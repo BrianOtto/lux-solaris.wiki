@@ -86,7 +86,7 @@ Other planets have different ages / forms. This is why some ETs have 6 fingers.
 **Notes**
 
 * I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names should be exchanged with something new and made-up.
-* We want to create our own Fantasy world and language.
+* We want to create a unique Fantasy world, with its own set of gods, heroes and languages.
 * The game takes place at the end of the Age of Heroes, when most went underground during the cataclysm.
 * We will sometimes have contact with the other ages through magic or time travel technology.
 
