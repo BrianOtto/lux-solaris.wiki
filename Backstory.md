@@ -99,6 +99,6 @@ After Earth, we will evolve on Venus, then Mercury, and eventually return to our
 * The game takes place at the end of the Age of Heroes, when most went underground during the cataclysm.
 * We will sometimes have contact with the other ages through magic or time travel technology.
 * There appear to be some parallels to The Golden Bough by James Frazer. Investigate this further ...
-  * Frazer proposed that mankind progresses from magic through religious belief to scientific thought
-  * Magic aims at controlling nature directly, whereas religion aims at controlling it indirectly through supernatural beings
-  * The death of the sacred king may be a metaphor for the death of the sun
+  * Frazer proposed that mankind progresses from magic through religious belief to scientific thought.
+  * Magic aims at controlling nature directly, whereas religion aims at controlling it indirectly through supernatural beings.
+  * The death of the sacred king may be a metaphor for the death of the sun.
