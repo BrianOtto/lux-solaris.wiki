@@ -83,13 +83,6 @@ This is also why we have 5 fingers on Earth. 4 fingers (ages) and 1 thumb (evolu
 
 Other planets have different ages / forms. This is why some ETs have 6 fingers.
 
-**Notes**
-
-* I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names should be changed to something new and made-up.
-* We want to create a unique Fantasy world, with its own set of gods, heroes and languages.
-* The game takes place at the end of the Age of Heroes, when most went underground during the cataclysm.
-* We will sometimes have contact with the other ages through magic or time travel technology.
-
 ### Solar System
 
 The solar system contains a series of planets that are used to evolve humanity into a solar being.
@@ -97,3 +90,15 @@ The solar system contains a series of planets that are used to evolve humanity i
 We are currently experiencing the Planetary Ages of Earth, but previously we were on Mars.
 
 After Earth, we will evolve on Venus, then Mercury, and eventually return to our source, the Sun.
+
+
+### Notes
+
+* I have mentioned a lot of biblical and historical references, but these should be kept to a minimum in the game. We can use these things as references, but the names should be changed to something new and made-up.
+* We want to create a unique Fantasy world, with its own set of gods, heroes and languages.
+* The game takes place at the end of the Age of Heroes, when most went underground during the cataclysm.
+* We will sometimes have contact with the other ages through magic or time travel technology.
+* There appear to be some parallels to The Golden Bough by James Frazer. Investigate this further ...
+  * Frazer proposed that mankind progresses from magic through religious belief to scientific thought
+  * Magic aims at controlling nature directly, whereas religion aims at controlling it indirectly through supernatural beings
+  * The death of the sacred king may be a metaphor for the death of the sun
